@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autos Deportivos</title>
+
+<style>
+
+body
+<nav>
+        <a href="index.html">Inicio</a>
+        <a href="pagina1.html">Deportivos</a>
+        <a href="pagina2.html">Camionetas</a>
+        <a href="pagina3.html">Galería</a>
+    </nav>
+{
+    font-family:Arial, Helvetica, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+}
+
+header{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+h1{
+    margin:0;
+}
+
+/* CARRUSEL */
+
+.slider{
+    width:80%;
+    height:420px;
+    margin:30px auto;
+    overflow:hidden;
+    border-radius:15px;
+    box-shadow:0 0 15px black;
+}
+
+.slides{
+    display:flex;
+    width:400%;
+    animation:cambio 16s infinite;
+}
+
+.slides img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+}
+
+@keyframes cambio{
+
+0%,20%{
+transform:translateX(0%);
+}
+
+25%,45%{
+transform:translateX(-100%);
+}
+
+50%,70%{
+transform:translateX(-200%);
+}
+
+75%,100%{
+transform:translateX(-300%);
+}
+
+}
+
+/* VIDEO */
+
+.video{
+    text-align:center;
+    margin:40px;
+}
+
+video{
+    width:70%;
+    border-radius:10px;
+}
+
+/* TABLA */
+
+table{
+    width:95%;
+    margin:40px auto;
+    border-collapse:collapse;
+    background:white;
+}
+
+th{
+    background:#c00000;
+    color:white;
+    padding:15px;
+}
+
+td{
+    border:1px solid gray;
+    text-align:center;
+    padding:10px;
+}
+
+td img{
+    width:180px;
+    border-radius:10px;
+}
+
+tr:nth-child(even){
+    background:#efefef;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Catálogo de Autos Deportivos</h1>
+<p>Los mejores deportivos del mundo</p>
+
+</header>
+
+<!-- CARRUSEL -->
+
+<div class="slider">
+
+<div class="slides">
+
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="Ferrari">
+
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7" alt="Lamborghini">
+
+<img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c" alt="Porsche">
+
+<img src="https://images.unsplash.com/photo-1502877338535-766e1452684a" alt="McLaren">
+
+</div>
+
+</div>
+
+<!-- VIDEO -->
+
+<div class="video">
+
+<h2>Video de Autos Deportivos</h2>
+
+<video controls>
+
+<source src="video.mp4" type="video/mp4">
+
+Tu navegador no soporta video.
+
+</video>
+
+</div>
+
+<!-- TABLA -->
+
+<table>
+
+<tr>
+
+<th>Modelo</th>
+<th>Marca</th>
+<th>Imagen</th>
+<th>Motor</th>
+<th>Precio</th>
+
+</tr>
+
+<tr>
+<td>Ferrari SF90</td>
+<td>Ferrari</td>
+<td><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70"></td>
+<td>V8 Híbrido</td>
+<td>$520,000</td>
+</tr>
+
+<tr>
+<td>Lamborghini Huracán</td>
+<td>Lamborghini</td>
+<td><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7"></td>
+<td>V10</td>
+<td>$280,000</td>
+</tr>
+
+<tr>
+<td>Porsche 911 Turbo S</td>
+<td>Porsche</td>
+<td><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c"></td>
+<td>Bóxer 6</td>
+<td>$230,000</td>
+</tr>
+
+<tr>
+<td>McLaren 720S</td>
+<td>McLaren</td>
+<td><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a"></td>
+<td>V8 Twin Turbo</td>
+<td>$315,000</td>
+</tr>
+
+<tr>
+<td>Bugatti Chiron</td>
+<td>Bugatti</td>
+<td><img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b"></td>
+<td>W16</td>
+<td>$3,200,000</td>
+</tr>
+
+<tr>
+<td>Aston Martin DBS</td>
+<td>Aston Martin</td>
+<td><img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d"></td>
+<td>V12</td>
+<td>$340,000</td>
+</tr>
+
+<tr>
+<td>Chevrolet Corvette Z06</td>
+<td>Chevrolet</td>
+<td><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"></td>
+<td>V8</td>
+<td>$115,000</td>
+</tr>
+
+<tr>
+<td>Nissan GT-R</td>
+<td>Nissan</td>
+<td><img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1"></td>
+<td>V6 Twin Turbo</td>
+<td>$120,000</td>
+</tr>
+
+<tr>
+<td>Ford GT</td>
+<td>Ford</td>
+<td><img src="https://images.unsplash.com/photo-1502164980785-f8aa41d53611"></td>
+<td>V6 EcoBoost</td>
+<td>$500,000</td>
+</tr>
+
+<tr>
+<td>Koenigsegg Jesko</td>
+<td>Koenigsegg</td>
+<td><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b"></td>
+<td>V8 Biturbo</td>
+<td>$3,000,000</td>
+</tr>
+
+</table>
+
+<footer>
+
+<h3>Catálogo de Autos Deportivos © 2026</h3>
+
+</footer>
+
+</body>
+</html>ina

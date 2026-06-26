@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carros Deportivos</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 20px;
+            text-align: center;
+        }
+
+        h1{
+            color: darkred;
+        }
+
+        /* Tabla */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+
+        th, td{
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        th{
+            background-color: #cc0000;
+            color: white;
+        }
+
+        /* Carrusel */
+        .carrusel{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            overflow-x: auto;
+            margin: 20px;
+        }
+
+        .carrusel img{
+            width: 120px;
+            height: 80px;
+            border-radius: 10px;
+            border: 2px solid black;
+        }
+
+        /* Video */
+        video{
+            width: 400px;
+            border-radius: 10px;
+        }
+ /* Menú */
+ nav{
+            background:#111;
+            padding:15px;
+            text-align:center;
+        .info{
+            background: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        a{
+            color: blue;
+            text-decoration: none;
+        }
+
+        a:hover{
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="pagina1.html">Deportivos</a>
+        <a href="pagina2.html">Camionetas</a>
+        <a href="pagina3.html">Galería</a>
+    </nav>
+    <h1>Carros Deportivos</h1>
+
+    <!-- Tabla 6 columnas y 5 filas -->
+    <table>
+        <tr>
+            <th>Marca</th>
+            <th>Modelo</th>
+            <th>Velocidad</th>
+            <th>Motor</th>
+            <th>País</th>
+            <th>Año</th>
+        </tr>
+
+        <tr>
+            <td>Ferrari</td>
+            <td>488 GTB</td>
+            <td>330 km/h</td>
+            <td>V8</td>
+            <td>Italia</td>
+            <td>2022</td>
+        </tr>
+
+        <tr>
+            <td>Lamborghini</td>
+            <td>Aventador</td>
+            <td>350 km/h</td>
+            <td>V12</td>
+            <td>Italia</td>
+            <td>2021</td>
+        </tr>
+
+        <tr>
+            <td>Porsche</td>
+            <td>911 Turbo</td>
+            <td>320 km/h</td>
+            <td>Bóxer</td>
+            <td>Alemania</td>
+            <td>2023</td>
+        </tr>
+
+        <tr>
+            <td>Bugatti</td>
+            <td>Chiron</td>
+            <td>420 km/h</td>
+            <td>W16</td>
+            <td>Francia</td>
+            <td>2022</td>
+        </tr>
+    </table>
+
+    <!-- Carrusel -->
+    <h2>Carrusel de Carros Deportivos</h2>
+
+    <div class="carrusel">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="Ferrari">
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7" alt="Lamborghini">
+        <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c" alt="Porsche">
+        <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d" alt="Bugatti">
+    </div>
+
+    <!-- Video -->
+    <h2>Video de Carros Deportivos</h2>
+
+    <video controls>
+        <source src="video.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+    </video>
+
+    <!-- Información -->
+    <div class="info">
+        <h2>Información</h2>
+
+        <p><strong>Ferrari:</strong> Marca italiana famosa por sus autos de alto rendimiento.</p>
+
+        <p><strong>Lamborghini:</strong> Fabricante de superdeportivos de lujo.</p>
+
+        <p><strong>Porsche:</strong> Reconocida por sus deportivos y tecnología alemana.</p>
+
+        <p><strong>Bugatti:</strong> Produce algunos de los autos más rápidos del mundo.</p>
+
+        <h3>Más información:</h3>
+
+        <a href="https://www.ferrari.com" target="_blank">Sitio oficial Ferrari</a><br>
+
+        <a href="https://www.lamborghini.com" target="_blank">Sitio oficial Lamborghini</a><br>
+
+        <a href="https://www.porsche.com" target="_blank">Sitio oficial Porsche</a>
+    </div>
+
+</body>
+</html>
